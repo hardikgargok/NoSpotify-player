@@ -1,28 +1,15 @@
-# Koel Player [![Unit Tests](https://github.com/koel/player/actions/workflows/unit.yml/badge.svg)](https://github.com/koel/player/actions/workflows/unit.yml)
+# NoSpotify Player
 
-![Project banner with app screenshots](https://user-images.githubusercontent.com/8056274/126907246-9fa5c3c7-6bf1-4733-b36b-7b35d2db0bf6.jpg)
+NoSpotify Player is the companion app for a personal NoSpotify music server. It provides native playback, offline downloads, queue management, playlists, podcasts, radio, and secure server login on Android and iOS.
 
-The mobile app for Koel, which provides a complete mobile app experience and doesn't have the 
-[limitations](https://docs.koel.dev/#mobile-support-and-limitation) of the mobile web version. 
-Supports both iOS and Android.
+## Android download
 
-## Download
+Download the latest Android APK from the repository's [Actions builds](https://github.com/hardikgargok/NoSpotify-player/actions). The `NoSpotify-android-debug-apk` artifact is ready to install after each successful build.
 
-[<img src="https://user-images.githubusercontent.com/8056274/126906876-acd3784c-c984-40e0-a7f5-6d2a8194d294.png" height=64>](https://apps.apple.com/de/app/koel-player/id1576886982?l=en)
-[<img src="https://user-images.githubusercontent.com/8056274/128632258-2077abef-7d99-4299-a286-ae13a3df6dca.png" height=64>](https://play.google.com/store/apps/details?id=phanan.koel.app)
+## Development
 
-You can, of course, build the project and install the app on your own.
-
-## Contribution
-
-Koel Player is built on Flutter and Dart. If you're new to Flutter, here are a few resources to get you started:
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-
-For more help, visit the [online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+NoSpotify Player is built with Flutter and Dart. Use a current stable Flutter SDK, then run `flutter pub get` and `flutter run`.
 
 ## License
 
-MIT.
+NoSpotify Player is distributed under the MIT license. See [LICENSE](LICENSE).
